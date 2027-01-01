@@ -1,0 +1,5 @@
+﻿Jarvis.exe
+private/
+*.pdb
+
+*.log

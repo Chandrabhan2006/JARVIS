@@ -1,0 +1,109 @@
+trial,task,pass,ms,method
+1,480 resize,True,7.891,fixture
+1,480 enter note,True,0.351,fixture
+1,480 edit draft,True,2.738,fixture
+1,480 button,True,2.627,fixture
+1,480 menu new,True,0.228,fixture
+1,480 menu save,True,0.735,fixture
+1,480 select file,True,0.427,fixture
+1,480 disabled button,True,1.136,fixture
+1,480 dialog recovery,True,18.440,fixture
+1,480 ground center,True,2.778,fixture
+1,480 invoke button,True,343.130,UIA
+1,480 read controls,True,343.145,UIA
+1,640 resize,True,0.083,fixture
+1,640 enter note,True,0.238,fixture
+1,640 edit draft,True,0.211,fixture
+1,640 button,True,1.356,fixture
+1,640 menu new,True,0.266,fixture
+1,640 menu save,True,1.616,fixture
+1,640 select file,True,0.194,fixture
+1,640 disabled button,True,2.204,fixture
+1,640 dialog recovery,True,13.403,fixture
+1,640 ground center,True,0.103,fixture
+1,640 invoke button,True,194.804,UIA
+1,640 read controls,True,194.824,UIA
+1,800 resize,True,0.061,fixture
+1,800 enter note,True,0.198,fixture
+1,800 edit draft,True,0.311,fixture
+1,800 button,True,1.293,fixture
+1,800 menu new,True,0.093,fixture
+1,800 menu save,True,1.456,fixture
+1,800 select file,True,0.289,fixture
+1,800 disabled button,True,3.902,fixture
+1,800 dialog recovery,True,15.807,fixture
+1,800 ground center,True,0.052,fixture
+1,800 invoke button,True,208.821,UIA
+1,800 read controls,True,208.833,UIA
+2,480 resize,True,0.076,fixture
+2,480 enter note,True,0.160,fixture
+2,480 edit draft,True,0.236,fixture
+2,480 button,True,1.441,fixture
+2,480 menu new,True,0.216,fixture
+2,480 menu save,True,1.155,fixture
+2,480 select file,True,0.398,fixture
+2,480 disabled button,True,2.238,fixture
+2,480 dialog recovery,True,13.717,fixture
+2,480 ground center,True,0.029,fixture
+2,480 invoke button,True,196.238,UIA
+2,480 read controls,True,196.250,UIA
+2,640 resize,True,0.116,fixture
+2,640 enter note,True,0.273,fixture
+2,640 edit draft,True,0.402,fixture
+2,640 button,True,1.679,fixture
+2,640 menu new,True,0.088,fixture
+2,640 menu save,True,0.993,fixture
+2,640 select file,True,0.339,fixture
+2,640 disabled button,True,2.890,fixture
+2,640 dialog recovery,True,15.047,fixture
+2,640 ground center,True,0.045,fixture
+2,640 invoke button,True,209.376,UIA
+2,640 read controls,True,209.393,UIA
+2,800 resize,True,0.127,fixture
+2,800 enter note,True,0.196,fixture
+2,800 edit draft,True,0.666,fixture
+2,800 button,True,0.957,fixture
+2,800 menu new,True,0.047,fixture
+2,800 menu save,True,0.756,fixture
+2,800 select file,True,0.220,fixture
+2,800 disabled button,True,2.367,fixture
+2,800 dialog recovery,True,13.346,fixture
+2,800 ground center,True,0.071,fixture
+2,800 invoke button,True,180.680,UIA
+2,800 read controls,True,180.701,UIA
+3,480 resize,True,0.075,fixture
+3,480 enter note,True,0.225,fixture
+3,480 edit draft,True,0.233,fixture
+3,480 button,True,0.811,fixture
+3,480 menu new,True,0.088,fixture
+3,480 menu save,True,0.857,fixture
+3,480 select file,True,0.264,fixture
+3,480 disabled button,True,1.948,fixture
+3,480 dialog recovery,True,14.144,fixture
+3,480 ground center,True,0.071,fixture
+3,480 invoke button,True,180.284,UIA
+3,480 read controls,True,180.304,UIA
+3,640 resize,True,0.139,fixture
+3,640 enter note,True,0.116,fixture
+3,640 edit draft,True,0.245,fixture
+3,640 button,True,0.734,fixture
+3,640 menu new,True,0.146,fixture
+3,640 menu save,True,0.656,fixture
+3,640 select file,True,0.156,fixture
+3,640 disabled button,True,1.944,fixture
+3,640 dialog recovery,True,16.770,fixture
+3,640 ground center,True,0.052,fixture
+3,640 invoke button,True,196.745,UIA
+3,640 read controls,True,196.831,UIA
+3,800 resize,True,0.051,fixture
+3,800 enter note,True,0.124,fixture
+3,800 edit draft,True,0.201,fixture
+3,800 button,True,0.608,fixture
+3,800 menu new,True,0.043,fixture
+3,800 menu save,True,0.532,fixture
+3,800 select file,True,0.121,fixture
+3,800 disabled button,True,1.825,fixture
+3,800 dialog recovery,True,15.604,fixture
+3,800 ground center,True,0.021,fixture
+3,800 invoke button,True,194.248,UIA
+3,800 read controls,True,194.266,UIA

@@ -1,0 +1,1 @@
+﻿Original JARVIS preview. Windows components remain subject to Microsoft terms. Optional Ollama and whisper.cpp use MIT licenses. Qwen3 and Qwen3-VL model tags listed here identify Apache-2.0 models. See docs/Research.md for upstream sources. No third-party models, libraries or repository code redistributed.

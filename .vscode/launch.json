@@ -1,0 +1,13 @@
+﻿{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "JARVIS Windows",
+      "type": "clr",
+      "request": "launch",
+      "program": "${workspaceFolder}\\Jarvis.exe",
+      "cwd": "${workspaceFolder}",
+      "preLaunchTask": "Build JARVIS"
+    }
+  ]
+}

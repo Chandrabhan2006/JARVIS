@@ -1,0 +1,12 @@
+﻿{
+  "platform": "Windows 11 x64",
+  "runtime": ".NET Framework 4.8 built-in",
+  "nuget": [],
+  "optionalExternalUnpinned": [
+    "Ollama",
+    "qwen3:1.7b",
+    "qwen3-vl:2b",
+    "whisper.cpp",
+    "ggml-base.bin"
+  ]
+}
