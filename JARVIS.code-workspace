@@ -1,0 +1,13 @@
+{
+  "settings": {
+    "files.exclude": {
+      "**/private": true
+    }
+  },
+  "folders": [
+    {
+      "name": "JARVIS",
+      "path": "."
+    }
+  ]
+}

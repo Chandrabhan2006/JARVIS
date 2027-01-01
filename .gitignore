@@ -3,3 +3,14 @@ private/
 *.pdb
 
 *.log
+.env
+.env.*
+*.wav
+*.gguf
+*.bin
+*.dat
+*.key
+*.pem
+*.pfx
+*.user
+.vs/

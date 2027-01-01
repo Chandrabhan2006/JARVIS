@@ -1,6 +1,25 @@
-﻿# JARVIS • Windows 11 x64 preview
+# JARVIS
 
-Open Launch.cmd in the extracted, writable folder. Jarvis.exe is included and unsigned. To build it yourself, close the app and run Install.cmd. No admin privileges or package manager are needed for the basic build. In VS Code open this folder and press Ctrl Shift B. F5 requires the Microsoft C# debugger with CLR support.
+**Windows 11 x64 · C# · Local-first desktop assistant · Preview**
+
+JARVIS lets you create notes, launch apps and inspect a selected window from a native Windows interface. It can highlight a control before you act, read visible text with Windows OCR and ask for approval before desktop actions. Optional local models handle free-form instructions.
+
+## Build and run
+
+Clone the repository into a writable directory and open JARVIS.code-workspace in VS Code. The source checkout excludes executables, model weights, logs and personal data. In the integrated PowerShell terminal, run
+
+~~~powershell
+.\Install.cmd
+.\Launch.cmd
+~~~
+
+The build uses the Windows .NET Framework compiler and requires no NuGet restore. Close the app before rebuilding. Ctrl Shift B builds in VS Code. F5 requires a C# debugger with CLR support.
+
+## Preview status
+
+Start with the built-in commands below. Free-form planning requires a running local Ollama server and installed models. Multilingual speech and autonomous completion across third-party apps are unverified. Keep the app supervised.
+
+[Benchmark report](benchmarks/Report.md) · [Desktop test checklist](benchmarks/Practical.csv) · [Design and research](docs/Research.md) · [Dependency notices](NOTICE.txt)
 
 ## First run
 
@@ -31,3 +50,4 @@ Optional multilingual push-to-talk uses the official whisper.cpp Windows x64 rel
 ## Diagnostics
 
 Run Tests.cmd in an extracted copy. It overwrites benchmark outputs and creates a startup verification note. See benchmarks/Report.md for scope and docs/Research.md for decisions and limitations. If build fails verify 64-bit Windows 11, .NET Framework 4.8, System.Speech and Windows metadata. If a window is absent restore it first. Only the main window of each supported process is listed. Elevated apps and certain custom controls may be inaccessible. Errors at launch go to startup-error.log. Use a fresh folder for each release and keep private out of version control.
+
